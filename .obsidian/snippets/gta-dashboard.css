@@ -1,0 +1,346 @@
+/* ============================================
+   SAINT PETERSBURG STORIES — GTA Dashboard
+   Подключи: Settings → Appearance → CSS snippets
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Rajdhani:wght@600;700&display=swap');
+
+/* ── ФОНОВАЯ ТЕМА СТРАНИЦЫ ── */
+.gta-dashboard {
+  background: #0a0a0a !important;
+}
+
+.gta-dashboard .markdown-preview-view,
+.gta-dashboard .cm-content {
+  background: #0a0a0a !important;
+  color: #e0e0e0 !important;
+  font-family: 'Rajdhani', sans-serif !important;
+  font-size: 15px !important;
+}
+
+/* ── ШАПКА / ЗАГОЛОВОК ── */
+.gta-header {
+  text-align: center;
+  padding: 40px 20px 20px;
+  background: linear-gradient(180deg, #000000 0%, #0d0d0d 60%, transparent 100%);
+  border-bottom: 2px solid #f5c518;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.gta-rockstar {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 11px;
+  letter-spacing: 6px;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.gta-title-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+/* ГЛАВНЫЙ ЗАГОЛОВОК — GTA-стиль с свечением */
+.gta-title {
+  font-family: 'Oswald', 'Arial Black', sans-serif;
+  font-size: clamp(42px, 8vw, 80px);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: #f5c518;
+  text-shadow:
+    0 0 10px #f5c518,
+    0 0 20px #f5c518,
+    0 0 40px #ff8800,
+    0 0 80px #ff4400,
+    2px 2px 0px #000,
+    4px 4px 0px #7a6000;
+  line-height: 1;
+  animation: gta-pulse 3s ease-in-out infinite;
+}
+
+.gta-title-sub {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(16px, 3vw, 28px);
+  letter-spacing: 14px;
+  color: #ffffff;
+  text-shadow:
+    0 0 8px #ffffff,
+    0 0 16px #aaaaff;
+  margin-top: 4px;
+}
+
+/* Римская V */
+.gta-roman {
+  font-family: 'Oswald', serif;
+  font-size: clamp(28px, 5vw, 52px);
+  color: #ff4444;
+  text-shadow:
+    0 0 10px #ff4444,
+    0 0 25px #ff0000;
+  letter-spacing: 8px;
+  margin-top: 6px;
+}
+
+.gta-tagline {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: #888;
+  margin-top: 14px;
+  text-transform: uppercase;
+}
+
+/* Анимация пульсации заголовка */
+@keyframes gta-pulse {
+  0%, 100% {
+    text-shadow:
+      0 0 10px #f5c518,
+      0 0 20px #f5c518,
+      0 0 40px #ff8800,
+      0 0 80px #ff4400,
+      2px 2px 0px #000;
+  }
+  50% {
+    text-shadow:
+      0 0 20px #f5c518,
+      0 0 40px #ffcc00,
+      0 0 80px #ff8800,
+      0 0 120px #ff4400,
+      2px 2px 0px #000;
+  }
+}
+
+/* ── ЗАГОЛОВКИ СЕКЦИЙ ── */
+.gta-section-title {
+  font-family: 'Oswald', sans-serif !important;
+  font-size: 18px !important;
+  letter-spacing: 4px !important;
+  text-transform: uppercase !important;
+  color: #f5c518 !important;
+  text-shadow: 0 0 8px #f5c518, 0 0 16px #ff8800 !important;
+  border-left: 4px solid #f5c518 !important;
+  padding: 6px 0 6px 14px !important;
+  margin: 28px 0 14px !important;
+  background: linear-gradient(90deg, rgba(245,197,24,0.08) 0%, transparent 60%) !important;
+}
+
+/* ── КАРТОЧКИ СТАТИСТИКИ ── */
+.gta-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.gta-stat-card {
+  background: linear-gradient(135deg, #111 0%, #1a1a1a 100%);
+  border: 1px solid #333;
+  border-top: 2px solid #f5c518;
+  border-radius: 4px;
+  padding: 16px 12px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.gta-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(245, 197, 24, 0.2);
+  border-color: #f5c518;
+}
+
+.gta-stat-icon {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.gta-stat-value {
+  font-family: 'Oswald', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.gta-stat-label {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #666;
+  margin-top: 4px;
+  text-transform: uppercase;
+}
+
+/* ── ПРОГРЕСС-БАР ── */
+.gta-progress-wrap {
+  margin: 16px 0 8px;
+}
+
+.gta-progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #888;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.gta-progress-track {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 2px;
+  height: 22px;
+  overflow: hidden;
+  position: relative;
+}
+
+.gta-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ff4400, #f5c518, #ffee00);
+  box-shadow: 0 0 12px #f5c518, 0 0 24px #ff8800;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  transition: width 0.8s ease;
+  min-width: 36px;
+}
+
+.gta-progress-pct {
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  color: #000;
+  font-weight: 700;
+  padding-right: 6px;
+}
+
+/* ── ХАРАКТЕРИСТИКИ ── */
+.gta-chars-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.gta-char-row {
+  display: grid;
+  grid-template-columns: 28px 140px 1fr 40px;
+  align-items: center;
+  gap: 10px;
+}
+
+.gta-char-icon {
+  font-size: 16px;
+  text-align: center;
+}
+
+.gta-char-name {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #aaa;
+  text-transform: uppercase;
+}
+
+.gta-char-track {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 2px;
+  height: 14px;
+  overflow: hidden;
+}
+
+.gta-char-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.6s ease;
+}
+
+.gta-char-val {
+  font-family: 'Oswald', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: right;
+}
+
+/* ── ТАБЛИЦЫ DATAVIEW ── */
+.gta-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 14px;
+  margin: 8px 0 20px;
+}
+
+.gta-dashboard th {
+  background: #111;
+  color: #f5c518 !important;
+  font-family: 'Oswald', sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 10px 12px;
+  border-bottom: 2px solid #f5c518;
+  text-align: left;
+}
+
+.gta-dashboard td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #1e1e1e;
+  color: #ccc;
+}
+
+.gta-dashboard tr:hover td {
+  background: rgba(245, 197, 24, 0.05);
+  color: #fff;
+}
+
+.gta-dashboard tr:nth-child(even) td {
+  background: rgba(255,255,255,0.02);
+}
+
+/* ── РАЗДЕЛИТЕЛЬ ── */
+.gta-dashboard hr {
+  border: none;
+  border-top: 1px solid #222;
+  margin: 24px 0;
+}
+
+/* ── ФУТЕР ── */
+.gta-footer {
+  text-align: center;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #333;
+  text-transform: uppercase;
+  padding: 20px 0 10px;
+  border-top: 1px solid #1a1a1a;
+  margin-top: 30px;
+}
+
+/* ── ССЫЛКИ ── */
+.gta-dashboard a {
+  color: #f5c518 !important;
+  text-decoration: none !important;
+}
+
+.gta-dashboard a:hover {
+  color: #fff !important;
+  text-shadow: 0 0 8px #f5c518;
+}
+
+/* ── АДАПТИВ ── */
+@media (max-width: 600px) {
+  .gta-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .gta-char-row {
+    grid-template-columns: 24px 100px 1fr 36px;
+  }
+}
